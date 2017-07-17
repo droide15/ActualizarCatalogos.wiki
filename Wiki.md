@@ -1,0 +1,3 @@
+Para resetear la tabla sat_catalogos ir a: http://programamesta.gear.host
+
+...pagina en construccion...mas informacion proximamente...
